@@ -3,8 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cühela — Karanlıktan Hikmete | Türkçe Kelime ve Vecize Oyunu</title>
-  <meta name="description" content="Cühela: Kelime avı, 27 Harf 27 Soru günlük meydan okuma, Risale-i Nur Külliyatı vecize stüdyosu, gizlilik politikası ve destek portalı.">
+  <title>Cühela — Türkçe Kelime, Lügat, Vecize ve Edebiyat Oyunu</title>
+  <meta name="description" content="Cühela: 43.094 kelimelik Türkçe ve Osmanlıca lügat, 32.937 ses klibi, 27 Harf 27 Soru, canlı 1v1 düello, SM-2 aralıklı tekrar ve 4.549 vecize ile reklamsız kelime ve edebiyat oyunu.">
+  <link rel="canonical" href="https://mehmetfethioglu.github.io/cuhela/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cühela — Karanlıktan Hikmete | Türkçe Kelime ve Edebiyat Oyunu">
+  <meta property="og:description" content="43.094 kelimelik sesli lügat, 27 Harf 27 Soru, canlı 1v1 düello ve 4.549 vecizeyle reklamsız, çevrimdışı Türkçe kelime oyunu.">
+  <meta property="og:image" content="https://mehmetfethioglu.github.io/cuhela/icon.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,8 +24,15 @@
         "name": "Cühela",
         "operatingSystem": "Android, iOS",
         "applicationCategory": "GameApplication",
-        "softwareVersion": "4.8.1",
-        "description": "Karanlıktan Hikmete: Türkçe kelime avı, 27 harfli günlük bilgi çarkı ve Risale-i Nur vecize keşif oyunu.",
+        "softwareVersion": "4.11.0",
+        "inLanguage": "tr",
+        "url": "https://mehmetfethioglu.github.io/cuhela/",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "TRY"
+        },
+        "description": "Cühela; 43.094 kelimelik yerel lügat, 32.937 ses klibi (18.500+ sesli kelime), 4.549 vecize, 24 edebiyat ve hikmet koleksiyonu, 27 Harf 27 Soru, canlı 1v1 düello ve SM-2 aralıklı tekrar sunan reklamsız Türkçe kelime ve edebiyat oyunudur.",
         "author": { "@type": "Organization", "name": "AkarWorks", "email": "akarbilisimteknolojileri@gmail.com" }
       },
       {
@@ -27,10 +40,26 @@
         "mainEntity": [
           {
             "@type": "Question",
+            "name": "Cühela kaç kelime ve ses klibi içeriyor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cühela v4.11.0 sürümü 43.094 kelimelik yerel Türkçe ve Osmanlıca lügat, 32.937 doğal ses klibi (18.500+ seslendirilmiş kelime), 4.549 vecize ve 24 farklı edebiyat ve hikmet koleksiyonu içerir."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Cühela reklamsız ve çevrimdışı oynanabiliyor mu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet. Cühela tamamen reklamsızdır. Kelime avı, 27 Harf 27 Soru ve yerel sözlük internet bağlantısı olmadan çevrimdışı çalışır."
+            }
+          },
+          {
+            "@type": "Question",
             "name": "Cühela profil fotoğrafımı sunucuya yüklüyor mu?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Hayır. Profil fotoğrafınız yalnızca cihazınızın yerel depolamasında saklanır, hiçbir sunucuya gönderilmez."
+              "text": "Hayır. Profil fotoğrafı yalnızca cihazın yerel depolamasında saklanır ve hiçbir sunucuya gönderilmez."
             }
           },
           {
@@ -38,7 +67,7 @@
             "name": "Cühela Plus aboneliğimi nasıl geri yüklerim?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Uygulama içi Ayarlar > Üyelik & Mağaza > Satın Alımları Geri Yükle adımından önceki satın alımlarınızı geri yükleyebilirsiniz."
+              "text": "Uygulama içi Ayarlar > Üyelik ve Mağaza > Satın Alımları Geri Yükle adımından önceki satın alımlar geri yüklenebilir."
             }
           }
         ]
@@ -59,24 +88,27 @@
     .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-weight: 800; }
     .brand img { width: 42px; height: 42px; border-radius: 12px; border: 2px solid var(--ink); }
     .tabs { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
-    .tab-btn { background: var(--surface); color: var(--ink); border: 2px solid var(--ink); border-radius: 14px; padding: 8px 16px; font: inherit; font-weight: 800; font-size: 14px; cursor: pointer; box-shadow: 0 3px 0 var(--ink); transition: transform .08s; }
+    .tab-btn { display: inline-block; text-decoration: none; background: var(--surface); color: var(--ink); border: 2px solid var(--ink); border-radius: 14px; padding: 8px 16px; font: inherit; font-weight: 800; font-size: 14px; cursor: pointer; box-shadow: 0 3px 0 var(--ink); }
     .tab-btn.active { background: var(--accent); color: #fff; }
-    .tab-btn:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--ink); }
     .tiles { display: inline-flex; gap: 6px; margin-bottom: 14px; }
     .tile { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 10px; border: 2px solid var(--ink); font-weight: 900; font-size: 19px; box-shadow: 0 2.5px 0 var(--ink); background: var(--surface); }
     .tile.t2 { background: var(--accent); color: #fff; transform: rotate(3deg); }
     .tile.t4 { background: var(--coral); color: #fff; transform: rotate(3deg); }
     .tile.t5 { background: var(--sand); color: #fff; transform: rotate(-3deg); }
     .tile.t1 { transform: rotate(-4deg); }
-    .hero-sub { max-width: 620px; margin: 0 auto; font-weight: 700; font-size: 16px; }
+    .hero-sub { max-width: 680px; margin: 0 auto 18px; font-weight: 700; font-size: 16px; }
+    .store-row { display: inline-flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+    .store-btn { display: inline-block; text-decoration: none; background: #1B1917; color: #FCFBF8; padding: 11px 20px; border-radius: 14px; font-weight: 800; font-size: 14px; border: 2px solid #1B1917; box-shadow: 0 3px 0 rgba(0,0,0,.28); }
+    .store-btn.alt { background: #FFFFFF; color: #1B1917; }
     main { max-width: 920px; margin: 28px auto 48px; padding: 0 18px; }
-    .panel { display: none; }
-    .panel.active { display: block; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 18px; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 18px 0 26px; }
+    .stat { background: var(--surface); border: 2px solid var(--ink); border-radius: 16px; padding: 14px; text-align: center; box-shadow: 0 3px 0 var(--ink); }
+    .stat strong { display: block; font-size: 22px; font-weight: 900; color: var(--accent); }
+    .stat span { font-size: 12.5px; color: var(--ink-muted); font-weight: 700; }
     .card { background: var(--surface); border: 2px solid var(--ink); border-radius: 20px; padding: 20px; box-shadow: 0 4px 0 var(--ink); }
     .card h3 { font-size: 17px; font-weight: 800; margin-bottom: 6px; }
-    .card p, .card li { color: var(--ink-muted); font-size: 14.5px; }
-    .card ul { padding-left: 18px; margin-top: 8px; }
+    .card p { color: var(--ink-muted); font-size: 14.5px; }
     .pill { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 800; background: var(--muted-bg); border: 1.5px solid var(--ink); margin-bottom: 8px; }
     .pill.coral { background: var(--coral); color: #fff; }
     .pill.accent { background: var(--accent); color: #fff; }
@@ -85,107 +117,88 @@
     summary { font-weight: 800; cursor: pointer; }
     details p { margin-top: 8px; color: var(--ink-muted); font-size: 14px; }
     footer { text-align: center; padding: 20px; color: var(--ink-muted); font-size: 13px; border-top: 1px solid var(--border); }
-    a.cta { display: inline-block; margin-top: 12px; background: var(--coral); color: #fff; text-decoration: none; font-weight: 800; padding: 10px 18px; border-radius: 14px; border: 2px solid var(--ink); box-shadow: 0 3px 0 var(--ink); }
   </style>
 </head>
 <body>
   <header class="arena">
     <nav class="topbar" aria-label="Ana menü">
-      <a class="brand" href="#anasayfa">
+      <a class="brand" href="index.html">
         <img src="icon.png" alt="Cühela logosu">
         <span>Cühela</span>
       </a>
-      <div class="tabs" role="tablist">
-        <button class="tab-btn active" data-tab="anasayfa" role="tab">Anasayfa</button>
-        <button class="tab-btn" data-tab="gizlilik" role="tab">Gizlilik Politikası</button>
-        <button class="tab-btn" data-tab="destek" role="tab">Destek</button>
+      <div class="tabs" role="navigation" aria-label="Sayfalar">
+        <a class="tab-btn active" href="index.html" aria-current="page">Anasayfa</a>
+        <a class="tab-btn" href="privacy.html">Gizlilik Politikası</a>
+        <a class="tab-btn" href="terms.html">Kullanım Koşulları</a>
+        <a class="tab-btn" href="support.html">Destek</a>
       </div>
     </nav>
     <div class="tiles" aria-label="Cühela">
       <span class="tile t1">C</span><span class="tile t2">Ü</span><span class="tile">H</span>
       <span class="tile t4">E</span><span class="tile t5">L</span><span class="tile">A</span>
     </div>
-    <p class="hero-sub">Karanlıktan Hikmete — Kelime avla, 27 harfli günlük çarkta yarış ve Risale-i Nur vecizelerini keşfet.</p>
+    <p class="hero-sub">Karanlıktan Hikmete — 43.094 kelimelik sesli lügat, 27 Harf 27 Soru, canlı 1v1 düello ve 4.549 vecizeyle reklamsız Türkçe kelime ve edebiyat oyunu.</p>
+    <div class="store-row">
+      <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.akarworks.cuhela">Google Play'den İndir</a>
+      <a class="store-btn alt" href="https://apps.apple.com/tr/app/id6840713877">App Store'da Bul</a>
+    </div>
   </header>
 
   <main>
-    <section id="anasayfa" class="panel active">
-      <h2>Oyunun Dünyası</h2>
+    <section>
+      <h2>Cühela Nedir?</h2>
+      <p style="color: var(--ink-muted); font-size: 15px;">Cühela (v4.11.0), AkarWorks tarafından geliştirilen, reklamsız ve çevrimdışı oynanabilen Türkçe kelime, lügat, vecize ve edebiyat oyunudur. Cühela; Türkçenin köklü kelime hazinesini 24 edebiyat ve hikmet koleksiyonundan seçilmiş 4.549 vecize, 43.094 kelimelik yerel sözlük ve 32.937 doğal ses klibiyle bir araya getirir. Oyuncular 27 Harf 27 Soru bilgi çarkında süreye karşı yarışır, canlı 1v1 düelloda veya hızlı eşleşmede gerçek rakiplerle karşılaşır, 3B Selçuklu Medresesi koşu lobisinde süre biriktirir ve SM-2 aralıklı tekrar motoruyla kelimeleri kalıcı öğrenir.</p>
+      <div class="stats">
+        <div class="stat"><strong>43.094</strong><span>Yerel Lügat Kelimesi</span></div>
+        <div class="stat"><strong>32.937</strong><span>Doğal Ses Klibi</span></div>
+        <div class="stat"><strong>4.549</strong><span>Özgün Vecize</span></div>
+        <div class="stat"><strong>24</strong><span>Edebiyat &amp; Hikmet Koleksiyonu</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Oyun Modları</h2>
       <div class="grid">
         <article class="card">
-          <span class="pill accent">KELİME AVI</span>
-          <h3>Tahtada Kelime Avla</h3>
-          <p>Harf matrisinden hedef lügat kelimelerini bul, kombo akışı yakala ve anlam yankılarıyla kelimeleri kalıcı öğren.</p>
-        </article>
-        <article class="card">
           <span class="pill coral">GÜNÜN MEYDAN OKUMASI</span>
-          <h3>27 Harf, 27 Soru</h3>
-          <p>Her gün taze 27 soruluk bilgi çarkında süreye karşı yarış, günlük serini koru ve liderlik sıralamasında yüksel.</p>
+          <h3>27 Harf, 27 Soru &amp; Canlı 1v1 Düello</h3>
+          <p>Her gün taze 27 soruluk bilgi çarkında yarışın, aynı soru linkiyle arkadaşınıza meydan okuyun veya hızlı eşleşme ile canlı 1v1 düelloya katılın.</p>
         </article>
         <article class="card">
-          <span class="pill">KÜLLİYAT & STÜDYO</span>
-          <h3>23 Eser & Paylaşım Kartları</h3>
-          <p>Çözdüğün vecizeleri altın varaklı, logolu koleksiyon kartlarına dönüştürüp 4:5 gönderi veya 9:16 hikâye olarak paylaş.</p>
+          <span class="pill accent">KELİME AVI &amp; 3B MEDRESE</span>
+          <h3>Kelime Avı &amp; 3B Selçuklu Koşusu</h3>
+          <p>3B Selçuklu Medresesi koşusunda bonus süre ve 27-Soru Akçesi toplayın; harf matrisinde kelime avlayarak vecize boşluklarını tamamlayın.</p>
+        </article>
+        <article class="card">
+          <span class="pill">LÜGAT &amp; SM-2 TEKRAR</span>
+          <h3>Akıllı Sözlük &amp; Kart Stüdyosu</h3>
+          <p>18.500+ sesli kelimeyi çevrimdışı dinleyin, SM-2 Zayıf Kelime Kampı ile pekiştirin ve vecizeleri paylaşılabilir koleksiyon kartlarına dönüştürün.</p>
         </article>
       </div>
       <div class="card" style="margin-top: 18px;">
-        <span class="pill coral">CÜHELA PLUS & SM-2 AKILLI TEKRAR</span>
-        <h3>Çevrimdışı Ses Paketi, Zayıf Kelime Kampı ve 23 Eser</h3>
-        <p>Aylık, Yıllık veya Ömür Boyu Cühela Plus planlarıyla 5.840 sesli kelimeyi çevrimdışı indirin, 10 soruluk SM-2 Zayıf Kelime Kampını açın ve 23 Risale-i Nur eserinin tamamına kesintisiz erişin.</p>
+        <span class="pill coral">CÜHELA PLUS</span>
+        <h3>Çevrimdışı Ses Paketi, SM-2 Kampı ve Ekstra 27-Soru Hakkı</h3>
+        <p>Aylık, Yıllık veya Ömür Boyu Cühela Plus planlarıyla 18.500+ sesli kelimeyi (32.937 ses klibi) çevrimdışı indirin, 10 soruluk SM-2 Zayıf Kelime Kampına erişin, 27-Soru’da her gün +1 ekstra puanlı tur açın ve tüm koleksiyon ile temaları reklamsız kullanın.</p>
       </div>
     </section>
 
-    <section id="gizlilik" class="panel">
-      <h2>Gizlilik Politikası (Privacy Policy)</h2>
-      <div class="card">
-        <p><strong>Son Güncelleme:</strong> 4 Aralık 2026 • <strong>Geliştirici:</strong> AkarWorks</p>
-        <ul>
-          <li><strong>Profil Fotoğrafı ve Yerel Veriler:</strong> Seçtiğiniz profil fotoğrafı, yerel ses önbelleği ve oyun tercihleri cihazınızda saklanır; profil fotoğrafları hiçbir sunucuya yüklenmez.</li>
-          <li><strong>Bulut Eşitleme, Google/Apple Girişi ve Sıralama:</strong> İsteğe bağlı bulut yedeği (`player_sync`), OAuth hesap bağlantısı (`player_auth_links`, maskelenmiş `email_hint`), günlük 27-Soru skorları ve haftalık Divan Ligi kayıtları şifreli HTTPS ile birinci taraf Cloudflare D1 sunucumuzda saklanır.</li>
-          <li><strong>Birinci Taraf Anonim Telemetri:</strong> Kararlılık ve hata tespiti için anonim performans ve çökme olayları yalnızca kendi sunucumuza iletilir; üçüncü taraf reklam SDK'sı veya AD_ID takibi yoktur.</li>
-          <li><strong>Uygulama İçi Satın Alımlar:</strong> Cühela Plus ve Akçe paketleri tamamen Google Play Billing ve Apple App Store (StoreKit) üzerinden işlenir; kart bilgilerinize erişmeyiz.</li>
-          <li><strong>Kalıcı Hesap ve Veri Silme:</strong> Uygulama içi <strong>Ayarlar &rarr; Hesabımı ve Bulut Verilerimi Kalıcı Sil</strong> adımıyla tüm bulut ve cihaz verilerinizi anında silebilir, ayrıca <a href="mailto:akarbilisimteknolojileri@gmail.com">akarbilisimteknolojileri@gmail.com</a> üzerinden talepte bulunabilirsiniz.</li>
-        </ul>
-        <p style="margin-top: 12px;"><strong>English Summary:</strong> Cühela stores profile photos strictly on-device. Optional cloud backup, Google/Apple sign-in links, daily/weekly rankings, and first-party anonymous crash/telemetry logs are stored over HTTPS on our Cloudflare D1 backend with zero third-party ads or trackers. You can permanently delete your account and all cloud data in Settings.</p>
-      </div>
-    </section>
-
-    <section id="destek" class="panel">
-      <h2>Destek & Sıkça Sorulan Sorular</h2>
+    <section style="margin-top: 26px;">
+      <h2>Sıkça Sorulan Sorular</h2>
       <details open>
-        <summary>Satın aldığım Cühela Plus aboneliğini yeni cihazda nasıl geri yüklerim?</summary>
-        <p>Profil &gt; Ayarlar &gt; Üyelik &amp; Mağaza &gt; <strong>Satın Alımları Geri Yükle</strong> seçeneğine dokunun. Aynı Google veya Apple hesabıyla oturum açtığınızda haklarınız otomatik eşleşir.</p>
+        <summary>Cühela internet olmadan oynanabilir mi?</summary>
+        <p>Evet. Yerel 43.094 kelimelik sözlük, kelime avı oturumları ve 27 Harf 27 Soru modu internet olmadan çalışır. Bulut yedek, canlı düello ve haftalık lig için bağlantı gerekir.</p>
       </details>
       <details>
-        <summary>Profil fotoğrafım sunucuya gidiyor mu?</summary>
-        <p>Hayır. Profil fotoğrafınız yalnızca cihazınızın uygulama belgeleri klasöründe saklanır.</p>
+        <summary>Oyun ücretli mi veya reklam içeriyor mu?</summary>
+        <p>Cühela ücretsiz indirilir ve %100 reklamsızdır. İsteğe bağlı Cühela Plus aboneliği ve Ömür Boyu Plus ile ek temalar, çevrimdışı ses paketi ve ekstra günlük haklar açılabilir.</p>
       </details>
       <details>
-        <summary>Büyük yazı ve otomatik anlam yankısı ayarları nerede?</summary>
-        <p>Ayarlar &gt; Oynanış Tercihleri bölümünden varsayılan oturum uzunluğunu, büyük yazı boyutunu ve otomatik anlam yankısını dilediğiniz gibi açıp kapatabilirsiniz.</p>
+        <summary>Hesap ve veri silme nasıl yapılır?</summary>
+        <p>Ayarlar &rarr; Hesabımı ve Bulut Verilerimi Kalıcı Sil adımıyla tüm bulut ve cihaz verileri anında silinir. Ayrıntılar için <a href="privacy.html">Gizlilik Politikası</a> ve <a href="terms.html">Kullanım Koşulları</a> sayfalarını inceleyebilirsiniz.</p>
       </details>
-      <div class="card" style="margin-top: 14px;">
-        <h3>İletişim</h3>
-        <p>Hata bildirimi, öneri ve hesap talepleri için bizimle iletişime geçebilirsiniz.</p>
-        <a class="cta" href="mailto:akarbilisimteknolojileri@gmail.com?subject=C%C3%BChela%20Destek">E-posta Gönder: akarbilisimteknolojileri@gmail.com</a>
-      </div>
     </section>
   </main>
 
-  <footer>© 2026 Akarworks • Cühela (com.akarworks.cuhela) • <a href="privacy.html">Gizlilik</a> • <a href="support.html">Destek</a></footer>
-
-  <script>
-    const buttons = document.querySelectorAll('.tab-btn');
-    const panels = document.querySelectorAll('.panel');
-    function activate(id) {
-      const target = ['anasayfa', 'gizlilik', 'destek'].includes(id) ? id : 'anasayfa';
-      buttons.forEach(b => b.classList.toggle('active', b.dataset.tab === target));
-      panels.forEach(p => p.classList.toggle('active', p.id === target));
-      if (location.hash !== '#' + target) history.replaceState(null, '', '#' + target);
-    }
-    buttons.forEach(b => b.addEventListener('click', () => activate(b.dataset.tab)));
-    window.addEventListener('hashchange', () => activate(location.hash.replace('#', '')));
-    activate(location.hash.replace('#', ''));
-  </script>
+  <footer>© 2026 AkarWorks • Cühela (com.akarworks.cuhela) • v4.11.0 • <a href="privacy.html">Gizlilik</a> • <a href="terms.html">Kullanım Koşulları</a> • <a href="support.html">Destek</a></footer>
 </body>
 </html>

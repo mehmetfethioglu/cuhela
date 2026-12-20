@@ -1,0 +1,21 @@
+# Cühela — Karanlıktan Hikmete
+
+> Cühela (com.akarworks.cuhela), AkarWorks tarafından geliştirilen, reklamsız ve çevrimdışı oynanabilen Türkçe kelime, lügat, vecize ve edebiyat oyunudur.
+
+## Temel Gerçekler (v4.11.0+31)
+- 43.094 kelimelik yerel Türkçe ve Osmanlıca lügat veritabanı.
+- 32.937 doğal ses klibi (18.500+ seslendirilmiş kelime) ve isteğe bağlı çevrimdışı ses paketi.
+- 24 edebiyat ve hikmet koleksiyonundan seçilmiş 4.549 vecize.
+- 27 Harf 27 Soru süreli bilgi çarkı, canlı 1v1 WebSocket düello ve hızlı eşleşme.
+- 3B Selçuklu Medresesi koşu lobisi ve hafif 2B koşu modu seçeneği.
+- Bilimsel SM-2 aralıklı tekrar motoru ve 10 soruluk Zayıf Kelime Kampı.
+- Haftalık 20 kişilik Divan Ligi, çalışma grupları ve paylaşılabilir vecize/kelime kartları.
+- Sıfır reklam, sıfır AD_ID takibi, isteğe bağlı Google/Apple girişi ve uygulama içi kalıcı hesap silme.
+
+## Bağlantılar
+- [Ana Sayfa](https://mehmetfethioglu.github.io/cuhela/)
+- [Tam Dokümantasyon](https://mehmetfethioglu.github.io/cuhela/llms-full.txt)
+- [Canlı Düello](https://mehmetfethioglu.github.io/cuhela/duello/)
+- [Gizlilik Politikası](https://mehmetfethioglu.github.io/cuhela/privacy.html)
+- [Kullanım Koşulları / EULA](https://mehmetfethioglu.github.io/cuhela/terms.html)
+- [Destek](https://mehmetfethioglu.github.io/cuhela/support.html)

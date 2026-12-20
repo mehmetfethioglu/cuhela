@@ -1,0 +1,23 @@
+# Cühela — Karanlıktan Hikmete (Ayrıntılı Referans)
+
+Cühela (`com.akarworks.cuhela`), AkarWorks tarafından Android ve iOS için Flutter ile geliştirilen reklamsız ve çevrimdışı çalışabilen bir Türkçe kelime, lügat, vecize ve edebiyat oyunudur. Sürüm 4.11.0+31 itibarıyla uygulama 43.094 kelimelik yerel sözlük, 32.937 doğal ses klibi (18.500+ sesli kelime), 4.549 doğrulanmış vecize ve 24 farklı edebiyat ile hikmet koleksiyonunu barındırır.
+
+## Oyun Modları ve Öğrenme Sistemi
+
+Cühela dört ana deneyim katmanını tek bir İrfan puanı ve ekonomi döngüsünde birleştirir:
+
+- **27 Harf, 27 Soru:** A'dan Z'ye 27 harflik süreli bilgi çarkı, pas ve ikinci tur mekaniği, günlük sabit sıralama ve aynı soru tohumunu paylaşan meydan okuma kodları.
+- **Canlı 1v1 Düello ve Hızlı Eşleşme:** Cloudflare Durable Objects + WebSocket altyapısıyla eşzamanlı 3-2-1 başlangıçlı birebir düello, anlık rakip harf takibi ve bekleme süresiz yapay rakip yedeklemesi.
+- **3B Selçuklu Medresesi ve Kelime Avı:** Three.js WebGL2 (ve düşük bellekli cihazlar için hafif 2B mod) koşu lobisinde süre ve 27-Soru Akçesi toplanır; ardından harf matrisinden kelimeler bulunup vecize boşlukları tamamlanır.
+- **Akıllı Lügat ve SM-2 Aralıklı Tekrar:** 43.094 kelimelik anlık arama motoru, Osmanlıca-Türkçe karşılıklar, ilgili kelimeler ve unutma eğrisine göre çalışan SM-2 tekrar kartları.
+
+## Gizlilik, Güvenlik ve Fiyatlandırma
+
+Cühela üçüncü taraf reklam ağı ve AD_ID takibi içermez. Google Play Billing ve Apple StoreKit 2 satın alımları sunucu tarafında doğrulanır. Cühela Plus; Aylık, Yıllık ve Ömür Boyu seçenekleriyle 18.500+ sesli kelimenin çevrimdışı indirilmesini, 10 soruluk SM-2 Zayıf Kelime Kampını, 27-Soru için günlük +1 ekstra puanlı tur hakkını ve tüm koleksiyon ile temaları açar.
+
+## Resmi Bağlantılar
+- Web Portal: https://mehmetfethioglu.github.io/cuhela/
+- Google Play: https://play.google.com/store/apps/details?id=com.akarworks.cuhela
+- Gizlilik Politikası: https://mehmetfethioglu.github.io/cuhela/privacy.html
+- Kullanım Koşulları & EULA: https://mehmetfethioglu.github.io/cuhela/terms.html
+- Destek & İletişim: akarbilisimteknolojileri@gmail.com
